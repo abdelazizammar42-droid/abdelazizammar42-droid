@@ -54,16 +54,16 @@ IT support and AI automation specialist based in **Lleida, Spain**. I combine ha
 
 Selected technical challenges addressed with Claude Code, presented as problem → solution.
 
-- **Video file indexing from drives** — Problem: video files scattered across drives were hard to locate. → Solution: automated indexing and cataloguing for fast, reliable retrieval.
-- **AMMAR PROD business cards & Google Maps** — Problem: business identity was inconsistent across print and local search. → Solution: aligned business card design and Google Maps presence under one brand.
-- **Word 2021 translation add-in** — Problem: translating documents manually inside Word was slow and repetitive. → Solution: built a Word 2021 add-in to streamline in-document translation.
-- **Portfolio videos & editing workflow** — Problem: portfolio video editing lacked a consistent, repeatable process. → Solution: established an editing workflow for consistent, efficient delivery.
-- **RAW/JPEG photo analysis for portfolio** — Problem: selecting portfolio images from large RAW/JPEG sets was time-consuming. → Solution: analysed photo sets to identify and prepare the strongest images.
-- **C to PIC microcontroller memoire** — Problem: embedded C concepts for PIC microcontrollers needed clear technical documentation. → Solution: produced a technical memoire explaining PIC programming in C.
-- **Reels creation workflow** — Problem: short-form video creation was ad hoc and hard to repeat. → Solution: designed a structured workflow for planning and producing Reels.
-- **Presentation motion graphics animation** — Problem: static presentations did not communicate key points visually. → Solution: created motion graphics animation to make presentations clearer and more engaging.
-- **DRISS phone call system** — Problem: phone call handling needed a more systematic approach. → Solution: designed and automated a phone call system.
-- **Project context recovery** — Problem: lost project context made resuming work slow and error-prone. → Solution: recovered and rebuilt the context so work could continue efficiently.
+- **Media Asset Indexing Engine** — Problem: media files scattered across drives were hard to locate. → Solution: automated indexing and cataloguing for fast, reliable retrieval.
+- **Digital Business Identity & Maps Presence System** — Problem: business identity was inconsistent across print and local search. → Solution: aligned business card design and maps presence under one consistent brand system.
+- **Document Translation Add-in for Word** — Problem: translating documents manually inside Word was slow and repetitive. → Solution: built a Word add-in to streamline in-document translation.
+- **Automated Portfolio Video Pipeline** — Problem: portfolio video production and editing lacked a consistent, repeatable process. → Solution: built an automated pipeline for consistent, efficient video delivery.
+- **RAW/JPEG Image Analysis & Curation Tool** — Problem: selecting portfolio images from large RAW/JPEG sets was time-consuming. → Solution: analysed photo sets to identify and prepare the strongest images.
+- **Embedded C / PIC Microcontroller Firmware Project** — Problem: embedded C concepts for PIC microcontrollers needed clear implementation and documentation. → Solution: developed and documented PIC microcontroller firmware in C.
+- **Short-Form Video Production Workflow** — Problem: short-form video creation was ad hoc and hard to repeat. → Solution: designed a structured workflow for planning and producing short-form video.
+- **Motion Graphics Presentation System** — Problem: static presentations did not communicate key points visually. → Solution: created a motion graphics system to make presentations clearer and more engaging.
+- **AI Phone Call Automation System** — Problem: phone call handling was manual and needed a more systematic approach. → Solution: designed an AI-assisted system to automate phone call handling.
+- **Project Context Recovery Toolkit** — Problem: lost project context made resuming work slow and error-prone. → Solution: built a toolkit to recover and rebuild context so work can continue efficiently.
 
 ## GitHub Stats
 
