@@ -65,6 +65,33 @@ Selected technical challenges addressed with Claude Code, presented as problem �
 - **AI Phone Call Automation System** — Problem: phone call handling was manual and needed a more systematic approach. → Solution: designed an AI-assisted system to automate phone call handling.
 - **Project Context Recovery Toolkit** — Problem: lost project context made resuming work slow and error-prone. → Solution: built a toolkit to recover and rebuild context so work can continue efficiently.
 
+## AI Skills & Automation Workflows
+
+I maintain **90 custom Claude Code skills** and **15 custom Muse workflow skills**, organised as reusable technical systems rather than one-off prompts.
+
+### Applied automation systems
+
+- **Field Operations Agent** — AI-assisted coordination of on-site technical work, diagnostics and follow-up.
+- **Client Acquisition & Lead Scoring** — Lead research, qualification and prioritisation workflows.
+- **Appointment & Follow-up Automation** — Booking, reminders and structured follow-up sequences.
+- **Drone Regulation Compliance (AESA/EASA)** — Compliance checklists and documentation workflows for drone operations.
+- **Premiere Pro UXP Editing Automation** — Plugin-based automation for repetitive video editing tasks.
+- **Real Estate Photo/Video Workflow** — Repeatable capture, selection and editing pipeline for property media.
+- **Wedding Film Editing Workflow** — Structured editing workflow for long-form event films.
+- **Quotes & Invoicing Automation** — Automated preparation and organisation of quotes and invoices.
+- **PC Technical Service & Data Recovery** — Diagnostic, repair and data recovery procedures for PCs.
+- **YouTube Tutorial Production** — End-to-end workflow for planning, recording and publishing tutorials.
+
+### Skill families
+
+- **Automation & integrations:** n8n Agents & Workflow Patterns · WhatsApp Cloud API · Invoice Organization
+- **SEO & web:** SEO (AI / Local / Audit / Schema / Site Architecture) · UI/Web Design
+- **Marketing & growth:** Marketing & Copywriting Systems · Lead Research & Cold Email · LinkedIn Profile Optimization
+- **Media production:** Video Editing & Remotion · FFmpeg Media Processing · Transcription & Podcast Editing
+- **App building:** Replica App Building (recon / design / build / backend / deploy / test / diff)
+- **Career & documents:** Job Application & Resume Optimization
+- **Infrastructure & engineering:** Homelab Network Setup · Systematic Debugging
+
 ## GitHub Stats
 
 <div align="center">
