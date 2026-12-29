@@ -50,6 +50,21 @@ IT support and AI automation specialist based in **Lleida, Spain**. I combine ha
 | 🖨️ **Network & printer recovery** | Access-point deployments, extra LANs, printer network reconfiguration |
 | 📱 **AR restaurant menu** | Customers view dishes on their table with a smartphone |
 
+## Technical Problem-Solving Projects
+
+Selected technical challenges addressed with Claude Code, presented as problem → solution.
+
+- **Video file indexing from drives** — Problem: video files scattered across drives were hard to locate. → Solution: automated indexing and cataloguing for fast, reliable retrieval.
+- **AMMAR PROD business cards & Google Maps** — Problem: business identity was inconsistent across print and local search. → Solution: aligned business card design and Google Maps presence under one brand.
+- **Word 2021 translation add-in** — Problem: translating documents manually inside Word was slow and repetitive. → Solution: built a Word 2021 add-in to streamline in-document translation.
+- **Portfolio videos & editing workflow** — Problem: portfolio video editing lacked a consistent, repeatable process. → Solution: established an editing workflow for consistent, efficient delivery.
+- **RAW/JPEG photo analysis for portfolio** — Problem: selecting portfolio images from large RAW/JPEG sets was time-consuming. → Solution: analysed photo sets to identify and prepare the strongest images.
+- **C to PIC microcontroller memoire** — Problem: embedded C concepts for PIC microcontrollers needed clear technical documentation. → Solution: produced a technical memoire explaining PIC programming in C.
+- **Reels creation workflow** — Problem: short-form video creation was ad hoc and hard to repeat. → Solution: designed a structured workflow for planning and producing Reels.
+- **Presentation motion graphics animation** — Problem: static presentations did not communicate key points visually. → Solution: created motion graphics animation to make presentations clearer and more engaging.
+- **DRISS phone call system** — Problem: phone call handling needed a more systematic approach. → Solution: designed and automated a phone call system.
+- **Project context recovery** — Problem: lost project context made resuming work slow and error-prone. → Solution: recovered and rebuilt the context so work could continue efficiently.
+
 ## GitHub Stats
 
 <div align="center">
