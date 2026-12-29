@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0ea5e9&height=220&section=header&text=Abdelaziz%20Ammar&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Automation%20%C2%B7%20IT%20Support%20%26%20Networks%20%C2%B7%20Lleida&descAlignY=58&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:0ea5e9&height=220&section=header&text=Abdelaziz%20Ammar&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Automation%20%C2%B7%20IT%20Support%20%26amp;%20Networks%20%C2%B7%20Lleida&descAlignY=58&descSize=18" width="100%"/>
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2600&pause=900&color=0EA5E9&center=true&vCenter=true&width=640&lines=I+build+AI+agents+that+do+real+work;I+fix+networks%2C+PCs+and+printers+end+to+end;Automation+since+2025+%C2%B7+Claude+Code+daily)](https://git.io/typing-svg)
 
