@@ -54,8 +54,8 @@ IT support and AI automation specialist based in **Lleida, Spain**. I combine ha
 
 <div align="center">
 
-![Stats](https://github-readme-stats.vercel.app/api?username=abdelazizammar42-droid&show_icons=true&theme=tokyonight&hide_border=true)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=abdelazizammar42-droid&layout=compact&theme=tokyonight&hide_border=true)
+![Stats](https://github-readme-stats.zcy.dev/api?username=abdelazizammar42-droid&show_icons=true&theme=tokyonight&hide_border=true)
+![GitHub Streak](https://streak-stats.demolab.com/?user=abdelazizammar42-droid&theme=tokyonight&hide_border=true)
 
 </div>
 
