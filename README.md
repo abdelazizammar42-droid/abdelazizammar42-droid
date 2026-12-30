@@ -17,7 +17,7 @@ IT support and AI automation specialist based in **Lleida, Spain**. I combine ha
 - 🤖 Building AI agents and automations since **2025**, using **Claude Code daily** for real projects
 - 🛠️ Complete autonomous diagnosis and repair: hardware and software, PCs, phones, printers, networks
 - 🌐 LAN deployments from zero: RJ45 cabling, switches, access points, racks
-- 🎓 20+ credentials: OpenAI Academy, Claude Academy, Cisco Cybersecurity, IBM AI Literacy, Microsoft Learn, NVIDIA
+- 🎓 23 credentials: OpenAI Academy, Claude Academy, Cisco Cybersecurity, IBM AI Literacy, Microsoft Learn, NVIDIA
 - 📍 Lleida / Les Garrigues · Open to IT support, systems, networks and AI automation roles
 
 ## Tech Stack
@@ -90,7 +90,13 @@ I maintain **90 custom Claude Code skills** and **15 custom Muse workflow skills
 - **Media production:** Video Editing & Remotion · FFmpeg Media Processing · Transcription & Podcast Editing
 - **App building:** Replica App Building (recon / design / build / backend / deploy / test / diff)
 - **Career & documents:** Job Application & Resume Optimization
-- **Infrastructure & engineering:** Homelab Network Setup · Systematic Debugging
+- **Infrastructure & engineering:** Homelab Network Setup · Systematic Debugging · Router Hardening
+
+## Recent Updates - 2026-12-30
+
+- Public Job Agent: https://job-agent-public.pages.dev
+- Router hardening: added as an infrastructure and security skill.
+- AI certificates: now 23 certificates.
 
 ## GitHub Stats
 
